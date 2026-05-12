@@ -1,4 +1,4 @@
-# 
+# best meme coin sniper bot | new-token-detection + multi-chain-support is the best meme coin sniper bot, featuring new-token-detection and multi-chain-support. Fast, smart, and
 
 
 
